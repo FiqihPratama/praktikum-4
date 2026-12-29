@@ -1,3 +1,9 @@
+
+<img width="720" height="1600" alt="0160cd02-e596-4d76-9905-93125b22e731" src="https://github.com/user-attachments/assets/a5e103ad-b127-4eea-82c4-0a92e4d36ce3" />
+
+
+
+
 # KeuanganApp
 
 Aplikasi pencatatan pemasukan dan pengeluaran bulanan yang dibuat dengan Expo dan React Native. Data transaksi dan anggaran disimpan secara lokal menggunakan SQLite.
